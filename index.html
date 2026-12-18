@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankit | Real Estate & Architecture Websites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" data-hero-animate>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="site-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a class="brand" href="#hero" aria-label="Ankit home">
+        <span class="brand__name">Ankit</span>
+        <span class="brand__place">Real Estate</span>
+      </a>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+919914041289">+91 99140 41289</a>
+        <a class="btn-inquire" href="start-project.html">Contact</a>
+      </div>
+    </header>
+
+    <nav class="site-menu" id="site-menu" aria-hidden="true">
+      <div class="site-menu__inner">
+        <ul class="site-menu__links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#statement">Work</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="start-project.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="hero_image/2022PB63_7179-5-scaled.jpg"
+            alt=""
+            class="hero__image is-active"
+            data-hero-slide
+          />
+          <img
+            src="hero_image/bg-menu-full.jpg"
+            alt=""
+            class="hero__image"
+            data-hero-slide
+          />
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-hero-animate>Architecture · Real Estate · Digital</p>
+          <h1 class="hero__title">
+            <span data-hero-animate>Digital Homes</span>
+            <span data-hero-animate>For Landmark</span>
+            <span data-hero-animate>Properties</span>
+          </h1>
+          <p class="hero__subtitle" data-hero-animate>
+            Premium websites for developers, architects, and real-estate brands
+          </p>
+          <div class="hero__cta" data-hero-animate>
+            <a class="btn-inquire hero__btn" href="#statement">View Work</a>
+          </div>
+        </div>
+
+        <a
+          class="scroll-hint"
+          href="#statement"
+          aria-label="Scroll to next section"
+          data-hero-animate
+        >
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+            <path
+              d="M6 9l6 6 6-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      </section>
+
+      <section class="statement" id="statement" data-animate-section>
+        <div class="statement__media" aria-hidden="true">
+          <img
+            src="hero_image/second_hero.avif"
+            alt=""
+            class="statement__image"
+          />
+          <div class="statement__overlay"></div>
+        </div>
+
+        <div class="statement__layout">
+          <p class="statement__eyebrow">
+            <span>Selected Digital Work</span>
+            <span aria-hidden="true">•</span>
+            <span>Architecture</span>
+            <span aria-hidden="true">•</span>
+            <span>Real Estate</span>
+          </p>
+
+          <h2 class="statement__title">
+            <span class="statement__line">Websites</span>
+            <span class="statement__line">Built to</span>
+            <span class="statement__line">Stand Out.</span>
+          </h2>
+
+          <p class="statement__copy">
+            <span class="statement__caret" aria-hidden="true">&gt;</span>
+            Premium digital experiences for developers, architects and
+            real-estate brands, designed to make every property feel as
+            considered online as it is in the real world.
+          </p>
+
+          <a class="statement__explore" href="#projects">
+            <span>Explore</span>
+            <span class="statement__explore-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="services" id="services" data-animate-section>
+        <div class="services__glow" aria-hidden="true"></div>
+        <div class="services__wrap">
+          <header class="services__intro">
+            <p class="services__eyebrow">
+              <span class="services__eyebrow-line" aria-hidden="true"></span>
+              What We Do
+            </p>
+            <h2 class="services__title">
+              <span class="services__title-line">
+                <span>We build websites that help</span>
+              </span>
+              <span class="services__title-line">
+                <span>real businesses grow.</span>
+              </span>
+            </h2>
+            <p class="services__lead">
+              From strategy and design to SEO and launch, we create digital
+              experiences that help property brands attract buyers, build trust,
+              and convert interest into inquiries.
+            </p>
+            <a class="services__cta" href="service.html">
+              Let’s build together
+              <span class="services__cta-icon" aria-hidden="true">↗</span>
+            </a>
+          </header>
+
+          <div class="services__panel">
+            <ul class="services__rows">
+              <li class="services__row" data-service-row data-index="01">
+                <div class="services__num"><span>01</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/01_strategy_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Discover &amp; Plan</p>
+                  <h3>Strategy &amp; Consultation</h3>
+                  <p>
+                    We map your audience, market position, and project goals so
+                    every page supports how your property actually sells.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/01_strategy.jpg" alt="" />
+                  <span class="services__caption">Turn ideas into opportunities</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="Strategy and consultation">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+
+              <li class="services__row" data-service-row data-index="02">
+                <div class="services__num"><span>02</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/02_brand_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Craft &amp; Express</p>
+                  <h3>Brand Identity</h3>
+                  <p>
+                    Visual systems, typography, and art direction that make your
+                    development feel as considered online as it is on site.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/02_brand.jpg" alt="" />
+                  <span class="services__caption">Shape a brand that feels true</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="Brand identity">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+
+              <li class="services__row" data-service-row data-index="03">
+                <div class="services__num"><span>03</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/03_web_design_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Design &amp; Experience</p>
+                  <h3>Web Design</h3>
+                  <p>
+                    Editorial layouts for residences, amenities, and listings 
+                    designed to feel premium, clear, and easy to navigate.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/03_web_design.jpg" alt="" />
+                  <span class="services__caption">Design sites people remember</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="Web design">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+
+              <li class="services__row" data-service-row data-index="04">
+                <div class="services__num"><span>04</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/04_development_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Build &amp; Launch</p>
+                  <h3>Development</h3>
+                  <p>
+                    Fast, responsive builds with CMS tools for availability,
+                    floor plans, and updates, without constant developer help.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/04_development.jpg" alt="" />
+                  <span class="services__caption">Code that performs beautifully</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="Development">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+
+              <li class="services__row" data-service-row data-index="05">
+                <div class="services__num"><span>05</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/05_seo_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Optimize &amp; Attract</p>
+                  <h3>SEO &amp; Lead Generation</h3>
+                  <p>
+                    Technical SEO, local search, and lead flows so the right
+                    buyers find your project and know how to inquire.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/05_seo.jpg" alt="" />
+                  <span class="services__caption">Get found by the right people</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="SEO and lead generation">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+
+              <li class="services__row" data-service-row data-index="06">
+                <div class="services__num"><span>06</span></div>
+                <div class="services__icon" aria-hidden="true">
+                  <img src="what_we_do_assets/06_support_icon.png" alt="" />
+                </div>
+                <div class="services__info">
+                  <p class="services__tag">Maintain &amp; Scale</p>
+                  <h3>Ongoing Support</h3>
+                  <p>
+                    Updates, performance checks, and steady care so your site
+                    stays sharp long after launch day.
+                  </p>
+                </div>
+                <div class="services__thumb">
+                  <img src="what_we_do_assets/06_support.jpg" alt="" />
+                  <span class="services__caption">Stay sharp after launch</span>
+                </div>
+                <a class="services__arrow" href="#inquire" aria-label="Ongoing support">
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="vision" id="inquire" data-animate-section>
+        <div class="vision__media" aria-hidden="true">
+          <div class="vision__image">
+            <img src="hero_image/CTA.jpg" alt="" />
+          </div>
+          <div class="vision__overlay"></div>
+        </div>
+        <div class="vision__content">
+          <h2 class="vision__title">
+            <span>Let’s turn your vision</span>
+            <span>into impact.</span>
+          </h2>
+          <a class="vision__cta" href="start-project.html">
+            Contact
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" data-animate-section>
+        <div class="projects__wrap">
+          <header class="projects__intro">
+            <p class="projects__eyebrow">
+              <span class="projects__eyebrow-line" aria-hidden="true"></span>
+              Live Work
+            </p>
+            <h2 class="projects__title" data-projects-title aria-live="polite">
+              <span class="projects__title-line">
+                <span>Sites that</span>
+              </span>
+              <span class="projects__title-line">
+                <span>stop the scroll.</span>
+              </span>
+            </h2>
+            <p class="projects__lead">
+              Nine launches for developers, farmland, architecture and sales brands 
+              built to look expensive and convert.
+            </p>
+          </header>
+
+          <ul class="projects__grid">
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://jankal.in/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/jankal.jpg" alt="Jankal Group website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">01</span>
+                  <div class="projects__copy">
+                    <h3>Jankal Group</h3>
+                    <p>jankal.in</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://tulaprojects.com/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/tula.jpg" alt="Tula Properties website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">02</span>
+                  <div class="projects__copy">
+                    <h3>Tula Properties</h3>
+                    <p>tulaprojects.com</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://sadhvanafarms.com/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/sadhvana.jpg" alt="Sadhvana Farms website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">03</span>
+                  <div class="projects__copy">
+                    <h3>Sadhvana Farms</h3>
+                    <p>sadhvanafarms.com</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://melangeoneofficial.com/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/melange.jpg" alt="Melange One website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">04</span>
+                  <div class="projects__copy">
+                    <h3>Melange One</h3>
+                    <p>melangeoneofficial.com</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://magnoliadelight.co.in/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/magnolia.jpg" alt="Magnolia Delight website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">05</span>
+                  <div class="projects__copy">
+                    <h3>Magnolia Delight</h3>
+                    <p>magnoliadelight.co.in</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+            <li class="projects__item" data-project-item>
+              <a class="projects__card" href="https://rkcelesta.com/" target="_blank" rel="noopener noreferrer">
+                <div class="projects__media"><img src="images/projects/rkcelesta.jpg" alt="RK Celesta website" /></div>
+                <div class="projects__meta">
+                  <span class="projects__index">06</span>
+                  <div class="projects__copy">
+                    <h3>RK Celesta</h3>
+                    <p>rkcelesta.com</p>
+                  </div>
+                  <span class="projects__link" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="projects__strip">
+          <div class="projects__marquee" aria-hidden="true">
+            <div class="projects__track">
+              <figure class="projects__chip">
+                <img src="images/projects/stratus.jpg" alt="" />
+                <figcaption>Stratus</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mbrealty.jpg" alt="" />
+                <figcaption>MB Realty</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mandateco.jpg" alt="" />
+                <figcaption>Mandateco</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/stratus.jpg" alt="" />
+                <figcaption>Stratus</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mbrealty.jpg" alt="" />
+                <figcaption>MB Realty</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mandateco.jpg" alt="" />
+                <figcaption>Mandateco</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/stratus.jpg" alt="" />
+                <figcaption>Stratus</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mbrealty.jpg" alt="" />
+                <figcaption>MB Realty</figcaption>
+              </figure>
+              <figure class="projects__chip">
+                <img src="images/projects/mandateco.jpg" alt="" />
+                <figcaption>Mandateco</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <a class="projects__more" href="project.html">
+            Explore more
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="approach" id="approach" data-animate-section>
+        <div class="approach__wrap">
+          <header class="approach__heading">
+            <p class="approach__eyebrow">03, Approach</p>
+            <h2 class="approach__title" data-approach-title aria-live="polite">
+              <span class="approach__title-line"><span>Quiet design.</span></span>
+              <span class="approach__title-line"><span>Strong presence.</span></span>
+            </h2>
+          </header>
+
+          <div class="approach__body">
+            <p class="approach__copy" data-approach-copy>
+              Luxury does not need to shout. I use restrained layouts, confident typography, cinematic photography and subtle motion to create websites that feel premium from the first scroll.
+            </p>
+
+            <div class="approach__rule" aria-hidden="true"></div>
+
+            <ul class="approach__stats">
+              <li>
+                <span class="approach__value" data-count="4" data-pad="2" data-suffix="+">04+</span>
+                <span class="approach__label">Projects</span>
+              </li>
+              <li>
+                <span class="approach__value" data-count="100" data-suffix="%">100%</span>
+                <span class="approach__label">Responsive</span>
+              </li>
+              <li>
+                <span class="approach__value" data-count="24" data-suffix="/7">24/7</span>
+                <span class="approach__label">Digital Presence</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="build" id="capabilities" data-animate-section>
+        <div class="build__wrap">
+          <header class="build__intro">
+            <p class="build__eyebrow">04, Capabilities</p>
+            <div class="build__intro-row">
+              <h2 class="build__title">
+                <span class="build__title-line"><span>What we build.</span></span>
+              </h2>
+              <p class="build__lead">
+                Four ways we take a property brand from first impression to enquiry.
+              </p>
+            </div>
+          </header>
+
+          <div class="build__board">
+            <p class="build__display" data-build-display aria-hidden="true">01</p>
+
+            <ol class="build__list">
+              <li class="build__item is-active" data-build-item>
+                <button type="button">
+                  <span class="build__num">01</span>
+                  <span class="build__name">Property Websites</span>
+                </button>
+                <p class="build__copy">
+                  Immersive landing pages and project websites designed around architecture, interiors and location.
+                </p>
+              </li>
+              <li class="build__item" data-build-item>
+                <button type="button">
+                  <span class="build__num">02</span>
+                  <span class="build__name">Brand &amp; UI Direction</span>
+                </button>
+                <p class="build__copy">
+                  Elegant visual systems, typography, colour palettes and responsive interfaces for premium property brands.
+                </p>
+              </li>
+              <li class="build__item" data-build-item>
+                <button type="button">
+                  <span class="build__num">03</span>
+                  <span class="build__name">Development</span>
+                </button>
+                <p class="build__copy">
+                  Fast, responsive builds using modern web technology with clean interactions and polished motion.
+                </p>
+              </li>
+              <li class="build__item" data-build-item>
+                <button type="button">
+                  <span class="build__num">04</span>
+                  <span class="build__name">ERP Development</span>
+                </button>
+                <p class="build__copy">
+                  Custom ERP systems for managing the project, from inventory, tasks and timelines to teams and delivery.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start" data-animate-section>
+        <div class="start__media" aria-hidden="true">
+          <img
+            class="start__image is-active"
+            data-start-slide
+            src="hero_image/start-skyline-a.png"
+            alt=""
+          />
+          <img
+            class="start__image"
+            data-start-slide
+            src="hero_image/start-skyline-b.png"
+            alt=""
+          />
+          <div class="start__overlay"></div>
+        </div>
+
+        <div class="start__content">
+          <p class="start__eyebrow">05, Contact</p>
+          <h2 class="start__title" data-start-title aria-live="polite">
+            <span class="start__line"><span>Your next</span></span>
+            <span class="start__line"><span>property</span></span>
+            <span class="start__line"><span>deserves a better</span></span>
+            <span class="start__line"><span>first impression.</span></span>
+          </h2>
+          <a class="start__cta" href="start-project.html">
+            Let’s talk
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" data-animate-section>
+      <svg
+        class="site-footer__wave"
+        viewBox="0 0 1440 160"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0,118 C150,108 240,34 390,48 C560,64 700,118 860,132 C1040,148 1180,118 1320,108 C1380,104 1415,102 1440,104 L1440,160 L0,160 Z"
+        />
+      </svg>
+
+      <div class="site-footer__body">
+        <div class="site-footer__inner">
+          <a class="brand site-footer__brand" href="#hero" aria-label="Ankit home">
+            <span class="brand__name">Ankit</span>
+            <span class="brand__place">Real Estate</span>
+          </a>
+
+                    <nav class="site-footer__nav" aria-label="Footer">
+            <a href="#hero">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="#statement">Work</a>
+            <a href="project.html">Projects</a>
+            <a href="start-project.html">Inquire</a>
+          </nav>
+
+          <div class="site-footer__actions">
+            <a class="site-footer__phone" href="tel:+919914041289">+91 99140 41289</a>
+            <a class="btn-inquire site-footer__btn" href="start-project.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="site-footer__bar">
+          <p>Architecture · Real Estate · Digital</p>
+          <p>© 2026 Ankit. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js?v=build11"></script>
+  </body>
+</html>
